@@ -1,0 +1,40 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\M328PDEF.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\Debug\Lab.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Lab.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Lab.map</FILE>
+  <FILE>Lab.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <RESET><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>16</LINE></RESET>
+  <table7seg><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>11</LINE></table7seg>
+  <MOSTRARNUM><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>116</LINE></MOSTRARNUM>
+  <MAIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>61</LINE></MAIN>
+  <CHECK_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>88</LINE></CHECK_DOWN>
+  <antirrebote><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>133</LINE></antirrebote>
+  <WAIT_UP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>71</LINE></WAIT_UP>
+  <SHOW_UP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>83</LINE></SHOW_UP>
+  <WAIT_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>95</LINE></WAIT_DOWN>
+  <DEC_><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>105</LINE></DEC_>
+  <SHOW_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>109</LINE></SHOW_DOWN>
+  <D1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>135</LINE></D1>
+  <D2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\Lab\Lab\main.asm</FILE><LINE>136</LINE></D2>
+ </LABELS>
+</ASSEMBLER_INFO>

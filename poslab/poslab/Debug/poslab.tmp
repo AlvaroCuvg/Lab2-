@@ -1,0 +1,42 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\M328PDEF.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\Debug\poslab.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>poslab.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>poslab.map</FILE>
+  <FILE>poslab.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <RESET><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>17</LINE></RESET>
+  <table7seg><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>12</LINE></table7seg>
+  <MOSTRARNUM><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>161</LINE></MOSTRARNUM>
+  <SHOW_BIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>176</LINE></SHOW_BIN>
+  <MAIN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>83</LINE></MAIN>
+  <READ_BUTTONS><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>123</LINE></READ_BUTTONS>
+  <WAIT_100MS><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>187</LINE></WAIT_100MS>
+  <CHECK_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>141</LINE></CHECK_DOWN>
+  <antirrebote><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>204</LINE></antirrebote>
+  <WAIT_UP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>131</LINE></WAIT_UP>
+  <WAIT_DOWN><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>148</LINE></WAIT_DOWN>
+  <OVF_LOOP><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>190</LINE></OVF_LOOP>
+  <POLL_TOV0><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>191</LINE></POLL_TOV0>
+  <D1><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>206</LINE></D1>
+  <D2><FILE>C:\Users\contr\Documents\uvg\semestre 5\Microcontroladores\lab2\poslab\poslab\main.asm</FILE><LINE>207</LINE></D2>
+ </LABELS>
+</ASSEMBLER_INFO>
